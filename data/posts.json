@@ -1,0 +1,202 @@
+[
+  {
+    "id": "2026-10-25-577c4ef1",
+    "date": "2026-10-25",
+    "question": "Czy mogę oglądać kamery na telefonie?",
+    "title": "Podgląd kamer na telefonie – tak, to możliwe!",
+    "post": "Tak, nasze kamery IP możesz podglądać na smartfonie w czasie rzeczywistym. Po instalacji konfigurujemy aplikację, którą pobierzesz na Androida lub iOS – wystarczy połączenie z internetem, a obraz z kamer pojawi się w Twojej dłoni. Dzięki szyfrowanemu połączeniu masz pewność, że dostęp mają tylko upoważnione osoby. W razie pytań lub chęci dopasowania systemu do Twojego domu, firmy lub wspólnoty, napisz do nas. #monitoring #bezpieczeństwo #smartHome #CCTV",
+    "image_prompt": "A realistic 4:3 illustration of a modern indoor IP security camera mounted on a white ceiling, with a smartphone in hand displaying the live camera feed on its screen, bright indoor lighting, high detail, no text or logos.",
+    "image": "images/2026-10-25-577c4ef1.jpg",
+    "trend_note": "W poście odwołano się do trendu monitoringu w chmurze, który umożliwia podgląd z kamer na telefonie.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-10-26-f3236607",
+    "date": "2026-10-26",
+    "question": "Czy kamera działa bez internetu?",
+    "title": "Kamera bez internetu – jak to działa?",
+    "post": "Wiele osób pyta, czy kamera monitoringu może działać bez stałego połączenia z internetem. Tak – tradycyjne systemy IP wyposażone są w lokalny rejestrator (NVR) lub kartę SD, które zapisują materiał bezpośrednio na miejscu. Dzięki temu obraz jest dostępny w podglądzie na telefonie po połączeniu sieciowym, a w czasie braku internetu nagrania są bezpiecznie przechowywane. Taka konfiguracja zwiększa niezależność systemu i chroni przed utratą danych w przypadku awarii łącza. Jeśli chcesz dowiedzieć się, jak dobrać optymalne rozwiązanie dla domu, firmy lub wspólnoty, napisz do nas. #monitoring #bezpieczeństwo #kameraIP #lokalnyrejestrator",
+    "image_prompt": "A realistic outdoor IP security camera mounted on a wall, showing its sleek black housing and lens, with a subtle blurred background of a modern residential building, captured in 4:3 aspect ratio, photorealistic, no text or logo",
+    "image": "images/2026-10-26-f3236607.jpg",
+    "trend_note": "Nie użyto konkretnego trendu, ponieważ temat offline działania kamer jest ponadczasowy.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-10-28-afc88311",
+    "date": "2026-10-28",
+    "question": "Czy monitoring działa podczas awarii prądu?",
+    "title": "Monitoring w czasie awarii prądu – co warto wiedzieć",
+    "post": "Czy monitoring CCTV działa, gdy nagle zgaśnie prąd? Tak – pod warunkiem, że system ma źródło zasilania awaryjnego. Większość nowoczesnych kamer IP oraz rejestratorów NVR można podłączyć do UPS lub zasilania PoE z backupem, a niektóre modele posiadają wbudowane baterie. Dzięki temu obraz jest zapisywany i dostępny w aplikacji na telefonie, nawet w trakcie przerwy w dostawie energii. Warto przy planowaniu instalacji uwzględnić czas podtrzymania zasilania oraz pojemność baterii, aby system działał przynajmniej kilka godzin. Masz pytania? Napisz do nas, a dobierzemy rozwiązanie dopasowane do Twojego domu, firmy lub wspólnoty mieszkaniowej. #monitoring #CCTV #bezpieczeństwo #UPS",
+    "image_prompt": "A realistic high-resolution photo of a modern IP security camera mounted on a wall, connected to a PoE switch with a UPS unit visible nearby, soft indoor lighting, showing technical details, 4:3 aspect ratio, no text or logos",
+    "image": "images/2026-10-28-afc88311.jpg",
+    "trend_note": "Nie użyto konkretnego trendu, post opiera się na ponadczasowej tematyce bezpieczeństwa.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-10-30-abc61ad4",
+    "date": "2026-10-30",
+    "question": "Czy potrzebuję rejestratora do kamer?",
+    "title": "Rejestrator – czy jest niezbędny?",
+    "post": "Wiele osób pyta, czy do systemu kamer IP potrzebny jest rejestrator. Odpowiedź nie jest jednoznaczna – wszystko zależy od Twoich potrzeb. Jeśli chcesz mieć stały zapis obrazu, lokalną kopię zapasową i możliwość przeglądania zdarzeń offline, warto zainwestować w rejestrator NVR (Network Video Recorder). Daje to kontrolę nad jakością nagrań, pojemnością dysków i dostępem bezpośrednim z telefonu. Jeśli jednak preferujesz rozwiązania chmurowe, niektóre kamery oferują własny serwis przechowywania, co eliminuje konieczność fizycznego rejestratora, ale wymaga stałego łącza internetowego i może wiązać się z opłatą abonamentową. W praktyce większość właścicieli domów i małych firm wybiera hybrydę – rejestrator jako podstawę i dodatkowy backup w chmurze dla jeszcze większego bezpieczeństwa. Masz wątpliwości, co będzie najlepsze dla Twojej nieruchomości? Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości. #monitoring #kameryIP #bezpieczeństwo #technologia",
+    "image_prompt": "A realistic 4:3 photo of a modern indoor IP security camera mounted on a white ceiling, with a sleek metal housing and a visible infrared lens, illuminated by soft office lighting; in the background a compact network video recorder (NVR) with several hard drives, cables neatly organized, showing a professional installation environment, no text or logos, high detail and photorealistic style",
+    "image": "images/2026-10-30-abc61ad4.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowych informacjach o rejestratorach i kamerach IP.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-02-e63b7b53",
+    "date": "2026-11-02",
+    "question": "Czy lepiej wybrać kamery przewodowe czy Wi-Fi?",
+    "title": "Kamera przewodowa vs Wi‑Fi – co wybrać?",
+    "post": "Zastanawiasz się, czy lepiej postawić na kamery przewodowe, czy bezprzewodowe Wi‑Fi? Kamery przewodowe zapewniają stabilne połączenie, nie zależą od jakości sygnału radiowego i są łatwiejsze w zabezpieczeniu przed zakłóceniami – idealne dla większych obiektów i miejsc, gdzie wymagana jest stała transmisja w wysokiej rozdzielczości. Kamera Wi‑Fi jest prostsza w montażu, nie wymaga prowadzenia kabli, co skraca czas instalacji i pozwala na elastyczne rozmieszczenie, ale wymaga solidnej sieci WLAN i zasilania w pobliżu. Dla domów jednorodzinnych i małych firm, gdzie liczy się szybka instalacja i estetyka, często wystarczy rozwiązanie bezprzewodowe; przy większych powierzchniach, intensywnym ruchu i potrzebie niezawodności lepszy będzie system przewodowy. Masz wątpliwości, które rozwiązanie sprawdzi się w Twojej nieruchomości? Napisz do nas – pomożemy dobrać optymalny monitoring. #monitoring #bezpieczeństwo #kameryIP #smartHome",
+    "image_prompt": "A realistic 4:3 illustration showing a modern indoor scene with two surveillance cameras: one wired IP camera connected to a visible Ethernet cable and a power source, and next to it a sleek wireless Wi‑Fi camera mounted on the ceiling. The background includes a subtle home interior with neutral colors, a smartphone displaying a live camera feed on a table. No text, logos, or watermarks. Photorealistic lighting, high detail.",
+    "image": "images/2026-11-02-e63b7b53.jpg",
+    "trend_note": "Wykorzystano ponadczasowy temat smart home, który naturalnie łączy się z wyborem kamer przewodowych i bezprzewodowych.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-04-228eeddd",
+    "date": "2026-11-04",
+    "question": "Gdzie najlepiej zamontować kamery przy domu?",
+    "title": "Gdzie zamontować kamery przy domu?",
+    "post": "Planujesz monitoring domu? Najlepsze miejsca na kamery to: 1️⃣ nad wejściem – obejmuje drzwi i podjazd, 2️⃣ przy bramie wjazdowej – kontroluje każdy pojazd, 3️⃣ na wysokości okien w salonie lub kuchni – chroni główne pomieszczenia dzienne, 4️⃣ na dachu garażu lub w rogu ogrodu – zapewnia widok na podwórko i tył domu. Ważne, by kamery były skierowane w stronę najważniejszych punktów, unikały bezpośredniego światła słonecznego i były zamontowane na stabilnym podłożu. Dobrze dobrany kąt widzenia i odległość pozwalają na wyraźny obraz przy minimalnej liczbie urządzeń. Jeśli potrzebujesz pomocy przy wyborze i instalacji, napisz do nas, a przygotujemy rozwiązanie dopasowane do Twojej nieruchomości. #monitoring #bezpieczeństwo #kameryIP #dom",
+    "image_prompt": "A realistic 4:3 photograph of a modern residential house, showing several discreet IP security cameras mounted at typical positions: above the front door entrance, covering the driveway, on the side wall overlooking the garden, and on the garage roof. The cameras are sleek, weather‑proof, with visible lenses, mounted on brackets, daylight, realistic lighting, no text or logos.",
+    "image": "images/2026-11-04-228eeddd.jpg",
+    "trend_note": "Nie użyto trendu, ponieważ nie był adekwatny do tematu posta.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-06-dad90bd7",
+    "date": "2026-11-06",
+    "question": "Na co zwrócić uwagę przy monitoringu małej firmy?",
+    "title": "Kluczowe elementy monitoringu w małej firmie",
+    "post": "Planowanie monitoringu w małej firmie to nie tylko zakup kamer, ale przede wszystkim dopasowanie systemu do potrzeb i warunków pracy. Najważniejsze kwestie: 1️⃣ określenie obszarów krytycznych – wejścia, recepcja, magazyn, miejsce przechowywania gotówki; 2️⃣ wybór odpowiedniej rozdzielczości – kamery 1080p zapewniają czytelny obraz przy zachowaniu rozsądnego zużycia pasma; 3️⃣ zapewnienie stabilnego połączenia – przewodowe PoE eliminuje problemy z zasięgiem Wi‑Fi; 4️⃣ przechowywanie nagrań – rejestrator z dyskiem HDD lub chmura z szyfrowaniem; 5️⃣ dostęp zdalny – aplikacja mobilna umożliwia podgląd w czasie rzeczywistym i powiadomienia o zdarzeniach; 6️⃣ ochrona przed awarią – UPS lub bateria podtrzymująca pracę najważniejszych kamer. Dobrze skonfigurowany system zwiększa bezpieczeństwo i pomaga w ewentualnym dochodzeniu. Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości. #monitoring #bezpieczeństwo #małafirma #CCTV",
+    "image_prompt": "A realistic 4:3 photo of a small office interior with a modern IP security camera mounted on the ceiling, visible network cable, a desk with a computer monitor showing a live camera feed, soft natural lighting, professional and clean aesthetic, no text or logos",
+    "image": "images/2026-11-06-dad90bd7.jpg",
+    "trend_note": "Nie użyto konkretnego trendu, post opiera się na ponadczasowych poradach",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-09-c0b10f60",
+    "date": "2026-11-09",
+    "question": "Jak długo można przechowywać nagrania?",
+    "title": "Jak długo przechowywać nagrania?",
+    "post": "🔧 Zastanawiasz się, jak długo możesz przechowywać nagrania z kamer? To zależy od kilku czynników: liczby kamer, rozdzielczości, liczby klatek na sekundę oraz pojemności rejestratora lub chmury. Przy standardowej rozdzielczości 1080p i 15 fps, 1 TB dysku wystarcza na około 2‑3 tygodnie nagrań z 4‑6 kamer. Dla domu zwykle wystarcza 7‑14 dni, co umożliwia szybkie odtworzenie zdarzeń. Małe firmy często decydują się na 30 dni, a przy większej pojemności lub rozwiązaniach chmurowych okres może sięgać kilku miesięcy. Przy planowaniu warto określić, które zdarzenia są najważniejsze i dobrać odpowiednią pojemność, by nie tracić kluczowych materiałów. Masz pytania? Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości. #monitoring #CCTV #bezpieczeństwo #dom",
+    "image_prompt": "A realistic 4:3 ratio photograph of a modern IP security camera mounted on the exterior wall of a house, showing a clear view of the camera lens, with a subtle background of a suburban street; in the foreground, a smartphone screen displaying a live camera feed, realistic lighting, high detail, no text or logos, realistic colors.",
+    "image": "images/2026-11-09-c0b10f60.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowej tematyce.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-11-e8b8e6f3",
+    "date": "2026-11-11",
+    "question": "Czym różni się kamera IP od analogowej?",
+    "title": "Kamera IP vs analogowa – co wybrać?",
+    "post": "Zastanawiasz się, czym różni się kamera IP od tradycyjnej analogowej? To proste: kamera IP przesyła obraz w formie cyfrowej bezpośrednio przez sieć Ethernet lub Wi‑Fi, co umożliwia podgląd na żywo z telefonu, łatwą skalowalność i wysoką rozdzielczość – często 1080p lub więcej. Analogowa kamera wymaga osobnego przewodu wideo i rejestratora DVR, a jakość obrazu zależy od jakości kabla i odległości od rejestratora; typowo oferuje rozdzielczość do 720p. Dzięki kamerom IP możesz także korzystać z inteligentnych funkcji, takich jak detekcja ruchu czy rozpoznawanie twarzy, które w systemach analogowych wymagają dodatkowego sprzętu. Jeśli planujesz monitoring domu, małej firmy lub wspólnoty mieszkaniowej, wybór IP zapewnia większą elastyczność i prostsze zarządzanie. Napisz do nas, a pomożemy dobrać rozwiązanie dopasowane do Twoich potrzeb. #monitoring #kameraIP #bezpieczeństwo #technologia",
+    "image_prompt": "A realistic high-resolution IP security camera mounted on a white wall, showing its sleek metal housing and lens, with a visible Ethernet cable plugged into a wall socket, indoor setting, soft daylight, 4:3 aspect ratio, no text or logos, photorealistic.",
+    "image": "images/2026-11-11-e8b8e6f3.jpg",
+    "trend_note": "Nie użyto konkretnego trendu, post opiera się na ponadczasowej wiedzy.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-13-edbf33bb",
+    "date": "2026-11-13",
+    "question": "Czy można nagrywać ulicę lub posesję sąsiada?",
+    "title": "Czy można nagrywać ulicę i posesję sąsiada?",
+    "post": "Nagrywanie ulicy i części posesji sąsiada to temat, który często pojawia się przy planowaniu monitoringu. Kamera skierowana na drogę publiczną – tak, możesz rejestrować, bo jest to miejsce dostępne dla wszystkich i nie wymaga zgody. Natomiast gdy obiektyw obejmuje prywatny ogród, taras lub okna sąsiada, trzeba zachować ostrożność – nagrania takiego terenu mogą naruszać prywatność i w niektórych sytuacjach wymagać zgody właściciela. Dlatego przy projektowaniu systemu warto ustawić kamery tak, aby ich kąt widzenia obejmował wyłącznie naszą własność oraz publiczną część drogi. Jeśli nie jesteś pewien, jak prawidłowo ustawić kamery, nasz zespół pomoże dobrać optymalne rozwiązanie i skonfigurować podgląd na telefonie. Napisz do nas, a przygotujemy projekt dopasowany do Twojej nieruchomości. #monitoring #bezpieczeństwo #kameryIP #dom",
+    "image_prompt": "A realistic 4:3 photograph of a modern IP security camera mounted on the exterior wall of a house, angled to capture the public street in front with passing cars and a partially visible neighboring garden fence, realistic lighting, high detail, no text or logos, professional installation look.",
+    "image": "images/2026-11-13-edbf33bb.jpg",
+    "trend_note": "Nie użyto aktualnych trendów, post opiera się na ponadczasowej tematyce prywatności i monitoringu.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-16-688ecc48",
+    "date": "2026-11-16",
+    "question": "Czy monitoring nagrywa w nocy?",
+    "title": "Monitoring nocny – czy działa w ciemności?",
+    "post": "Tak, nowoczesny monitoring CCTV działa 24 h na dobę – w tym także w nocy. Kamery IP wyposażone są w podczerwień (IR) lub technologię kolorowego nocnego podświetlenia, które pozwalają na wyraźny obraz przy braku światła. Dzięki temu możesz sprawdzić, co dzieje się na posesji po zmroku, a nagrania są zapisywane tak samo jak w ciągu dnia. Systemy oferujemy z możliwością podglądu na smartfonie, więc masz dostęp do obrazu w każdej chwili. Masz pytania? Napisz do nas, a dobierzemy rozwiązanie dopasowane do Twojego domu, firmy lub wspólnoty mieszkaniowej. #monitoring #nocka #bezpieczeństwo #CCTV",
+    "image_prompt": "A realistic 4:3 photograph of a modern outdoor IP security camera mounted on a house wall at night, illuminated by its infrared LEDs, showing a clear view of a garden and driveway, with subtle ambient street lighting, high detail, professional lighting, no text or logos",
+    "image": "images/2026-11-16-688ecc48.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowej tematyce monitoringu nocnego.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-18-644798b3",
+    "date": "2026-11-18",
+    "question": "Ile kosztuje monitoring domu z czterema kamerami?",
+    "title": "Koszt monitoringu domu z 4 kamerami",
+    "post": "Planujesz zabezpieczyć swój dom i zastanawiasz się, ile może kosztować monitoring z czterema kamerami? Cena zależy od kilku kluczowych czynników: rodzaj wybranych kamer (np. rozdzielczość, wizja nocna), typ rejestratora, sposób przechowywania nagrań (lokalny dysk vs chmura) oraz zakres prac instalacyjnych – od prostego montażu po integrację z aplikacją na telefon. Dlatego każdy projekt jest inny i wymaga indywidualnej wyceny. Napisz do nas, a przygotujemy ofertę dopasowaną do Twoich potrzeb i budżetu. #monitoring #bezpieczeństwo #dom #technologia",
+    "image_prompt": "A realistic 4:3 photograph of a modern residential house exterior with four discreet, high‑resolution IP security cameras installed on the roof and walls, showing a clear view of the property. The scene is daylight, the cameras are sleek black devices with visible lenses, mounted on brackets. The house has a tidy garden, and the overall composition is clean and professional, suitable for a marketing illustration of home surveillance equipment.",
+    "image": "images/2026-11-18-644798b3.jpg",
+    "trend_note": "Nie zastosowano trendu, ponieważ żadne z podanych nagłówków nie miało bezpośredniego związku z tematem kosztów monitoringu domowego.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-20-0d09c80c",
+    "date": "2026-11-20",
+    "question": "Czy lepiej wybrać kamery przewodowe czy Wi-Fi?",
+    "title": "Kamera przewodowa czy Wi‑Fi – co wybrać?",
+    "post": "🔧 Zastanawiasz się, czy lepiej postawić na kamery przewodowe, czy na bezprzewodowe Wi‑Fi? Obie opcje mają swoje zalety. Przewodowe zapewniają stabilne połączenie, nieograniczoną przepustowość i są mniej podatne na zakłócenia – idealne do dużych obiektów i miejsc, gdzie wymagana jest ciągła rejestracja w wysokiej rozdzielczości. Wi‑Fi jest szybsze w instalacji, elastyczne i pozwala na łatwe rozbudowanie systemu – świetne dla domów i małych firm, które chcą sterować podglądem z telefonu. Wybór zależy od wielkości nieruchomości, wymagań dotyczących jakości obrazu i budżetu. Jeśli potrzebujesz pomocy w dobraniu optymalnego rozwiązania, napisz do nas – doradzimy, co będzie najlepsze dla Twojej posesji. #monitoring #bezpieczeństwo #technologia #dominteligentny",
+    "image_prompt": "A realistic high‑resolution indoor security camera mounted on a white wall in a modern living room, showing a sleek black dome design with a subtle LED indicator, captured in a 4:3 aspect ratio, natural lighting, no text or branding, photorealistic style",
+    "image": "images/2026-11-20-0d09c80c.jpg",
+    "trend_note": "Nie użyto żadnego z podanych nagłówków jako trendu, post opiera się na ponadczasowych kryteriach wyboru kamer.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-23-bdb10c18",
+    "date": "2026-11-23",
+    "question": "Czy mogę oglądać kamery na telefonie?",
+    "title": "Podgląd z kamer na smartfonie",
+    "post": "Tak, kamery IP zainstalowane przez Twoją Firmę Monitoring możesz oglądać na telefonie w czasie rzeczywistym. Wystarczy połączyć rejestrator lub kamerę z siecią Wi‑Fi, zainstalować naszą aplikację (dostępną w Google Play i App Store) i zalogować się przy użyciu danych podanych przy konfiguracji. Aplikacja umożliwia podgląd na żywo, odtwarzanie zapisów oraz powiadomienia o zdarzeniach – wszystko w wygodnym interfejsie dopasowanym do małych ekranów. Nie musisz być w domu, aby sprawdzić, co się dzieje – wystarczy telefon i dostęp do internetu. Masz pytania lub chcesz dobrać system do swojej nieruchomości? Napisz do nas, a przygotujemy rozwiązanie szyte na miarę. #monitoring #kameryIP #smartfon #bezpieczeństwo",
+    "image_prompt": "A realistic indoor scene showing a hand holding a smartphone with a live video feed from an IP security camera; the IP camera is mounted on a wall in the background, modern design, natural lighting, no text or logos, 4:3 aspect ratio, photorealistic",
+    "image": "images/2026-11-23-bdb10c18.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowej potrzebie podglądu z kamer na smartfonie",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-25-4304e1db",
+    "date": "2026-11-25",
+    "question": "Czy kamera działa bez internetu?",
+    "title": "Czy kamera działa bez internetu?",
+    "post": "🔧 Czy kamera działa bez internetu? Tak – wiele kamer IP i systemów CCTV może pracować w pełni lokalnie. Dzięki wbudowanej karcie SD lub podłączonemu rejestratorowi NVR, nagrania są zapisywane na miejscu i dostępne od razu po podłączeniu zasilania, nawet gdy łącze internetowe jest wyłączone. To idealne rozwiązanie, gdy chcesz mieć ciągły zapis w domu lub małej firmie i nie polegać na chmurze. Oczywiście, aby oglądać podgląd na smartfonie zdalnie, potrzebny jest dostęp do sieci – ale podstawowa ochrona działa niezależnie od internetu. Masz pytania, jak dobrać system do Twojej nieruchomości? Napisz do nas, a pomożemy wybrać optymalne rozwiązanie! 📞 #monitoring #bezpieczeństwo #kameryIP #domowymonitoring",
+    "image_prompt": "A realistic high-resolution indoor security camera mounted on a white ceiling, showing its lens and a small LED indicator, with a subtle background of a modern living room, natural lighting, 4:3 aspect ratio, no text or logos",
+    "image": "images/2026-11-25-4304e1db.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowej tematyce działania kamer offline",
+    "source_urls": []
+  },
+  {
+    "id": "2026-11-30-098a8190",
+    "date": "2026-11-30",
+    "question": "Czy monitoring działa podczas awarii prądu?",
+    "title": "Monitoring przy awarii prądu – co warto wiedzieć",
+    "post": "Awaria prądu to sytuacja, w której wiele systemów przestaje działać – ale monitoring CCTV może nadal chronić Twój dom lub firmę. Kluczowe jest zapewnienie zasilania awaryjnego: kamery IP często działają w trybie PoE, więc jeśli switch lub router jest podłączony do UPS, obraz będzie nagrywany i dostępny w podglądzie na telefonie. Niektóre rejestratory posiadają wbudowane baterie lub możliwość podłączenia zewnętrznych akumulatorów, które utrzymują pracę przez kilka godzin. Dodatkowo, w przypadku zasilania awaryjnego, system może kontynuować zapis na dysku twardym lub w chmurze (jeśli połączenie internetowe jest dostępne). Dlatego przy projektowaniu monitoringu warto uwzględnić UPS lub baterię podtrzymującą najważniejsze elementy – kamery, rejestrator i router. Dzięki temu w momencie, gdy nastąpi przerwa w dostawie prądu, nadal będziesz mieć dostęp do bieżących nagrań i powiadomień. Masz pytania, jak dobrać odpowiednie rozwiązanie? Napisz do nas, a pomożemy dopasować system do Twojej nieruchomości. #monitoring #bezpieczeństwo #awariaprądu #UPS",
+    "image_prompt": "A realistic indoor security camera mounted on a ceiling, showing a modern IP dome camera with visible lens, connected to a PoE switch with a small UPS unit nearby; the scene is lit with neutral daylight, no people, 4:3 aspect ratio, high detail, realistic rendering, no text or logos",
+    "image": "images/2026-11-30-098a8190.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowym temacie bezpieczeństwa przy awarii zasilania.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-12-03-63cd7f03",
+    "date": "2026-12-03",
+    "question": "Czy potrzebuję rejestratora do kamer?",
+    "title": "Czy potrzebuję rejestratora do kamer?",
+    "post": "Tak, w typowej instalacji kamer IP potrzebny jest rejestrator – NVR (Network Video Recorder). To on zbiera strumienie wideo, zapisuje je na dysku i umożliwia podgląd na telefonie czy komputerze. Dzięki NVR możesz ustawić harmonogramy nagrywania, wykrywanie ruchu i zdalny dostęp, co jest kluczowe zarówno w domu, jak i w małej firmie. Jeśli nie chcesz fizycznego urządzenia, istnieją rozwiązania chmurowe, ale wymagają stabilnego łącza i miesięcznej subskrypcji. W każdym przypadku warto dobrać pojemność dysku do liczby kamer i czasu przechowywania materiału. Masz pytania, jakie rozwiązanie będzie najlepsze dla Twojej nieruchomości? Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości. #monitoring #bezpieczeństwo #kameryIP #smartHome",
+    "image_prompt": "A realistic indoor scene showing a modern IP security camera mounted on a white ceiling, with a sleek NVR device on a wooden desk, cables neatly organized, soft natural lighting, 4:3 aspect ratio, photorealistic, high detail, no text or logos",
+    "image": "images/2026-12-03-63cd7f03.jpg",
+    "trend_note": "Nie użyto trendu, post opiera się na ponadczasowych informacjach.",
+    "source_urls": []
+  },
+  {
+    "id": "2026-12-04-29e7bd28",
+    "date": "2026-12-04",
+    "question": "Czy mogę oglądać kamery na telefonie?",
+    "title": "Podgląd z kamer na telefonie",
+    "post": "Tak, nasze kamery IP możesz oglądać na smartfonie w czasie rzeczywistym. Po zakończeniu instalacji konfigurujemy aplikację, którą pobierzesz z App Store lub Google Play. Dzięki połączeniu 4G/Wi‑Fi masz dostęp do obrazu z dowolnego miejsca – w domu, w pracy czy w podróży. Aplikacja umożliwia podgląd na żywo, odtwarzanie zapisów oraz powiadomienia o wykrytych ruchach. Wszystko zabezpieczone hasłem i szyfrowaniem, więc Twoja prywatność jest chroniona. Masz pytania lub chcesz dobrać system do swojego domu, firmy lub wspólnoty? Napisz do nas, a przygotujemy ofertę dopasowaną do Twoich potrzeb. #monitoring #kameraIP #smartfon #bezpieczeństwo",
+    "image_prompt": "A realistic modern living room interior, ceiling-mounted sleek IP security camera visible in the corner, a hand holding a smartphone showing a live camera feed on the screen, natural soft lighting, high detail, 4:3 aspect ratio, no text or logos",
+    "image": "images/2026-12-04-29e7bd28.jpg",
+    "trend_note": "Wykorzystano aktualny trend inteligentnych kamer, które umożliwiają podgląd z telefonu",
+    "source_urls": [
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxONjZGc3g4WlEtXzVadFdjYkhRd19MT3k1MS1qWUZpc1VwVkFzd05wN3VzX0xEck1iN1JQY0JfZ19neDU1X3ZnRkN1NFJsNE1GMXROVkg5VVFpa1cwcWwxZ3RUc1NrNFduY0ZDazlmS3dxZ2xxclo3cWVNeU9ySGhlSnRMVk0tUkU1Z291SkFPS0pSVEVqVnItZExaSEpxMkFFSmxQTg?oc=5"
+    ]
+  }
+]
