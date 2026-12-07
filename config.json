@@ -1,24 +1,15 @@
 {
-  "company_name": "Twoja Firma Monitoring",
-  "city": "Twoje miasto",
-  "audience": "właściciele domów, małe firmy, wspólnoty mieszkaniowe",
-  "tone": "fachowy, prosty, spokojny, pomocny, bez straszenia",
-  "services": ["montaż kamer IP", "monitoring domów", "monitoring firm", "konfiguracja podglądu na telefonie", "modernizacja instalacji CCTV"],
+  "company_name": "EDWOOD",
+  "city": "Biała Podlaska",
+  "audience": "przedstawiciele handlowi, działy zakupów, CEO, product managerowie dużych firm z branży drzewnej, producenci mebli, drzwi, stołów, blatów, schodów i innych elementów z płyty drewnianej - zdrewno lite oraz klejone na mikrowczep. Lokalizacja firm cała Europa oraz USA, Australia",
+  "tone": "fachowy, prosty, spokojny, pomocny, budzący zaufanie",
+  "services": ["produkcja płyty z drewna litego", "blaty kuchenne", "elementy do produkcji schodów", "produkcja desek elewacyjncyh z themro jesionu", "produkcja pelletu dębowego"],
   "customer_questions": [
-    "Ile kosztuje monitoring domu z czterema kamerami?",
-    "Czy kamera działa bez internetu?",
-    "Czy monitoring nagrywa w nocy?",
-    "Gdzie najlepiej zamontować kamery przy domu?",
-    "Czy mogę oglądać kamery na telefonie?",
-    "Czy monitoring działa podczas awarii prądu?",
-    "Czym różni się kamera IP od analogowej?",
-    "Czy potrzebuję rejestratora do kamer?",
-    "Jak długo można przechowywać nagrania?",
-    "Czy można nagrywać ulicę lub posesję sąsiada?",
-    "Na co zwrócić uwagę przy monitoringu małej firmy?",
-    "Czy lepiej wybrać kamery przewodowe czy Wi-Fi?"
+    "Dlaczego warto korzystać z naturalnego drewna?",
+    "Klejonka dębowa - wady i zalety",
+    "Jak uniknąć odkształcania się blatu drewnianego?"
   ],
-  "news_queries": ["monitoring CCTV kamery bezpieczeństwo domu", "kamery IP bezpieczeństwo cyberbezpieczeństwo", "monitoring wizyjny RODO Polska"],
-  "cta": "Napisz do nas, jeśli chcesz dobrać monitoring do swojej nieruchomości.",
+  "news_queries": ["płyty dębowe", "produkcja płyt drewnianych", "klajonka dębowa"],
+  "cta": "Sprawdź jak spokojna może być praca z nami.",
   "groq_model": "openai/gpt-oss-120b"
 }
